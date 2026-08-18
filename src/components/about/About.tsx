@@ -56,6 +56,7 @@ export default function About() {
                 src="/images/jp-portrait.jpg"
                 alt="Jason Paul Cartagena"
                 fill
+                sizes="260px"
                 className="object-cover grayscale contrast-125 brightness-95"
               />
               <div className="pointer-events-none absolute inset-0 mix-blend-color bg-phosphor opacity-90" />

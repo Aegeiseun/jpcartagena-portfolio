@@ -210,7 +210,7 @@ export default function Hero() {
               it's plain CSS rather than a raster image */}
           <div
             ref={glowRef}
-            className="absolute overflow-hidden rounded-[14%]"
+            className="absolute overflow-hidden rounded-[14%] opacity-0"
             style={{
               background:
                 "radial-gradient(circle, var(--phosphor-bright) 0%, var(--phosphor) 45%, var(--phosphor-dim) 75%, var(--crt-bg-elevated) 100%)",
@@ -223,7 +223,7 @@ export default function Hero() {
             scene's scale, so text sizing never inherits the zoom */}
         <div
           ref={bootRef}
-          className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center px-6"
+          className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center px-6 opacity-0 motion-reduce:opacity-100"
         >
           <div className="flex w-full max-w-xl flex-col gap-3 font-mono text-glow text-sm text-phosphor sm:text-base md:gap-4 md:text-xl">
             {BOOT_LINES.map((line, i) => (
@@ -232,13 +232,14 @@ export default function Hero() {
                 ref={(el) => {
                   lineRefs.current[i] = el;
                 }}
+                className="translate-y-1.5 opacity-0 motion-reduce:translate-y-0 motion-reduce:opacity-100"
               >
                 {line}
               </p>
             ))}
             <span
               ref={cursorRef}
-              className="animate-cursor-blink inline-block h-[1em] w-[0.6em] bg-phosphor align-middle"
+              className="animate-cursor-blink inline-block h-[1em] w-[0.6em] bg-phosphor align-middle opacity-0 motion-reduce:opacity-100"
             />
           </div>
         </div>
@@ -246,7 +247,7 @@ export default function Hero() {
         {/* full-bleed CRT power-on overlay */}
         <div
           ref={overlayRef}
-          className="crt-vignette crt-scanlines pointer-events-none absolute inset-0 z-30"
+          className="crt-vignette crt-scanlines pointer-events-none absolute inset-0 z-30 opacity-0 motion-reduce:opacity-55"
         />
       </div>
     </section>

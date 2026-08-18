@@ -19,12 +19,8 @@ const TITLE = "Jason Paul Cartagena · Vibe Coder / Creative Technologist";
 const DESCRIPTION =
   "Portfolio of Jason Paul Cartagena, a Vibe Coder and Creative Technologist who directs Claude Code through a spec-to-deploy workflow to ship production websites and Shopify stores.";
 
-// TODO before deploy: set metadataBase to the real production URL once
-// JP gives the final domain/repo name (see the HOLD note in CLAUDE.md).
-// Without it, absolute URLs for the OG/Twitter images resolve against
-// localhost during local builds — harmless for now, but should be fixed
-// before the first real deploy so social previews resolve correctly.
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.aegeiseun.com"),
   title: TITLE,
   description: DESCRIPTION,
   openGraph: {
@@ -40,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#050a05",
+  themeColor: "#080f08",
   colorScheme: "dark",
 };
 
