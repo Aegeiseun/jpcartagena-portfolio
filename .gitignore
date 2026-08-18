@@ -1,0 +1,59 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# personal/source files kept local only — not needed by the app itself
+# (the actual assets it uses live under public/ and src/assets/) and not
+# meant for a public repo (resume has a home address; the hero source
+# banners and this portrait are raw originals, not the on-site versions)
+JP_Cartagena_VibeCoding_Resume.pdf
+JP_Image.jpg
+Terminal_Hero_-Banner.png
+Terminal_Hero_Banner_2.0.png
+
+# unrelated Claude Code reference docs, not portfolio content
+front-end-design-skill.md
+frontend-design-review-skill.md
+taste-skill.md
+vercel-react-best-practices-skill.md
+
+# internal working/planning doc — kept local, not pushed
+CLAUDE.md
